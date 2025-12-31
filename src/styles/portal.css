@@ -1,0 +1,42 @@
+.portal-box {
+  background: #00475a;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  margin: 100px auto;
+  width: 300px;
+}
+
+.tooltip {
+  position: fixed;
+  top: 50px;
+  left: 50px;
+  background: black;
+  color: white;
+  padding: 5px;
+}
+
+.animated {
+  animation: fade 0.5s ease-in;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.nested-box {
+  background: orange;
+  padding: 5px;
+}
